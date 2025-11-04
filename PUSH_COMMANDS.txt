@@ -1,0 +1,43 @@
+# Quick Push to GitHub Commands
+# Copy dan paste commands ini setelah membuat repository di GitHub
+
+# ============================================
+# LANGKAH 1: Buat Repository di GitHub Dulu!
+# ============================================
+# 1. Buka: https://github.com/new
+# 2. Repository name: news-app-minggu5
+# 3. Description: React Native News App - Praktikum Minggu 5
+# 4. Public
+# 5. JANGAN centang "Add README" atau .gitignore
+# 6. Create Repository
+
+# ============================================
+# LANGKAH 2: Copy Commands di Bawah ke PowerShell
+# ============================================
+
+# Masuk ke folder project
+cd 'c:\Pongs\semester 7\Pemrorgaraman Aplikasi Bergerak\praktikum\minggu 5'
+
+# Tambahkan remote (GANTI [NAMA-REPO] dengan nama repo Anda!)
+git remote add origin https://github.com/OktavianIsmarudin/news-app-minggu5.git
+
+# Rename branch ke main
+git branch -M main
+
+# Push ke GitHub
+git push -u origin main
+
+# ============================================
+# JIKA ERROR AUTHENTICATION
+# ============================================
+# Buat Personal Access Token di: https://github.com/settings/tokens
+# Lalu gunakan command ini (ganti [TOKEN] dengan token Anda):
+
+git remote set-url origin https://OktavianIsmarudin:[TOKEN]@github.com/OktavianIsmarudin/news-app-minggu5.git
+git push -u origin main
+
+# ============================================
+# LINK REPOSITORY SETELAH PUSH
+# ============================================
+# https://github.com/OktavianIsmarudin/news-app-minggu5
+# ^ Copy link ini untuk laporan praktikum!
