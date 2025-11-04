@@ -1,0 +1,62 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                    QUICK START GUIDE                             ║
+║              Push ke GitHub OktavianIsmarudin                    ║
+╚══════════════════════════════════════════════════════════════════╝
+
+✅ TUGAS SUDAH SELESAI DIKERJAKAN:
+   • Tugas #2: Edit News Detail Screen ✓
+   • Tugas #3: Dokumentasi Lengkap ✓
+   • Tugas #4: Git Ready to Push ✓
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 LANGKAH CEPAT (3 MENIT):
+
+1️⃣  BUAT REPOSITORY DI GITHUB
+   → Buka: https://github.com/new
+   → Nama: news-app-minggu5
+   → Public
+   → Jangan centang apa-apa
+   → Create Repository
+
+2️⃣  PUSH KE GITHUB
+   → Buka PowerShell
+   → Copy-paste commands ini:
+
+   cd 'c:\Pongs\semester 7\Pemrorgaraman Aplikasi Bergerak\praktikum\minggu 5'
+   git remote add origin https://github.com/OktavianIsmarudin/news-app-minggu5.git
+   git branch -M main
+   git push -u origin main
+
+3️⃣  COPY LINK REPOSITORY
+   → https://github.com/OktavianIsmarudin/news-app-minggu5
+   → Masukkan ke form submission
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 FILE PENTING UNTUK DIBACA:
+
+   📄 RINGKASAN_PENGERJAAN.md  ← Ringkasan semua yang sudah dikerjakan
+   📄 LAPORAN_PRAKTIKUM.md     ← Laporan lengkap praktikum
+   📄 PANDUAN_GITHUB.md        ← Panduan detail push ke GitHub
+   📄 PUSH_COMMANDS.txt        ← Copy-paste commands
+   📄 README.md                ← Dokumentasi repository
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 JIKA ERROR AUTHENTICATION:
+
+   1. Buat token: https://github.com/settings/tokens
+   2. Generate new token (classic)
+   3. Pilih scope: repo
+   4. Copy token
+   5. Gunakan:
+      
+      git remote set-url origin https://OktavianIsmarudin:[TOKEN]@github.com/OktavianIsmarudin/news-app-minggu5.git
+      git push -u origin main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ SEMUA SUDAH SIAP! TINGGAL PUSH KE GITHUB! ✨
+
+Baca RINGKASAN_PENGERJAAN.md untuk detail lengkap.
